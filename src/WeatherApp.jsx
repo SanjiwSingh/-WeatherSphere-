@@ -1,5 +1,5 @@
+import SearchBox from "./SearchBox";
 
-import SearchBox from "./Searchbox";
 import InfoBox from "./InfoBox";
 import { useState } from "react";
 
@@ -16,7 +16,7 @@ export default function WeatherApp() {
 
   let updateInfo = (newInfo) => {
     setWeatherInfo(newInfo);
-  }
+  };
   return (
     <div style={{ textAlign: "center" }}>
       <h2>WeatherSphere </h2>
